@@ -1,0 +1,6 @@
+{
+  "name": "Black Box",
+  "description": "Private on-device AI lifelogging companion for the ESP32-S3 Black Box wearable locket prototype.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

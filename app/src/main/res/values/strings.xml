@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Black Box</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Black Box</string>
+    <string name="dashboard_subtitle">ESP32-S3 Mini · Local Hub</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_reconnecting">Reconnecting</string>
+    <string name="status_disconnected">Offline</string>
+    <string name="recording_active">Recording Active</string>
+    <string name="recording_kill_switch">Kill Switch Engaged</string>
+    <string name="recording_sos_alert">SOS Alert Triggered</string>
+    <string name="sync_now">Sync Now</string>
+    <string name="syncing_sd">Syncing SD…</string>
+    <string name="sync_complete">Up to Date</string>
+    <string name="pending_files_label">SD Sync Queue</string>
+    <string name="today_recorded_label">Today Recorded</string>
+    <string name="local_storage_label">Local Storage</string>
+    <string name="locket_hero_desc">Black Box wearable AI lifelogging locket hardware</string>
+    <string name="simulate_state_label">Expo Demo State</string>
+    <string name="pull_to_refresh_hint">Pull to refresh locket telemetry</string>
+    <string name="permissions_required_banner">Grant Bluetooth &amp; Notification access for live BLE sync</string>
+    <string name="permissions_grant_action">Grant Access</string>
+
+    <!-- Logs -->
+    <string name="logs_title">Lifelogs</string>
+    <string name="logs_search_placeholder">Search transcripts, tags, triggers…</string>
+    <string name="logs_empty_title">No matching logs</string>
+    <string name="logs_empty_subtitle">Try clearing your search or trigger filter chips.</string>
+    <string name="hold_to_delete_label">Hold to delete</string>
+    <string name="release_to_cancel">Keep holding…</string>
+    <string name="action_summarize">Summarize locally</string>
+    <string name="action_export">Export WAV</string>
+    <string name="action_share_transcript">Copy transcript</string>
+    <string name="action_bookmark">Toggle bookmark</string>
+    <string name="filter_all">All</string>
+    <string name="filter_voice">Voice</string>
+    <string name="filter_manual">Manual</string>
+    <string name="filter_sos">SOS</string>
+    <string name="filter_saved">Saved</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="section_connection">Connection</string>
+    <string name="section_audio_storage">Audio &amp; Storage</string>
+    <string name="section_privacy_triggers">Privacy &amp; Triggers</string>
+    <string name="section_local_ai">Local AI</string>
+    <string name="setting_ble_pair">BLE / Device Address</string>
+    <string name="setting_wifi_ip">Wi-Fi Transfer IP</string>
+    <string name="setting_auto_reconnect">Auto-reconnect</string>
+    <string name="setting_sample_rate">Sample rate</string>
+    <string name="setting_auto_sync">Auto-sync on connect</string>
+    <string name="setting_storage_limit">Local storage limit</string>
+    <string name="setting_clear_cache">Clear audio cache</string>
+    <string name="setting_kill_switch">Physical kill switch</string>
+    <string name="setting_sos_contact">SOS emergency contact</string>
+    <string name="setting_sos_action">SOS instant action</string>
+    <string name="setting_voice_trigger">Repeated voice trigger</string>
+    <string name="setting_trigger_keyword">Trigger phrase</string>
+    <string name="setting_trigger_sensitivity">Trigger sensitivity</string>
+    <string name="setting_on_device_ai">On-device transcription</string>
+    <string name="setting_ai_summarization">Auto-summarize sessions</string>
+    <string name="setting_ai_model">Local model / endpoint</string>
+    <string name="setting_ai_endpoint">Custom LAN endpoint</string>
+    <string name="notif_channel_sync_name">Locket Sync Service</string>
+    <string name="notif_channel_sync_desc">Keeps BLE/Wi-Fi audio transfer active from the Black Box ESP32-S3 locket.</string>
+    <string name="notif_channel_sos_name">SOS Alerts</string>
+    <string name="notif_channel_sos_desc">Instant priority alerts when the locket SOS button is pressed.</string>
+    <string name="cd_search">Search logs</string>
+    <string name="cd_close_search">Close search</string>
+    <string name="cd_more_actions">More actions</string>
+    <string name="cd_play_pause">Play or pause recording</string>
+    <string name="cd_refresh">Refresh</string>
+    <string name="cd_bookmark">Bookmark entry</string>
+    <string name="cd_delete">Hold to delete entry</string>
+    <string name="cd_hardware_status">Hardware status indicator</string>
+</resources>
